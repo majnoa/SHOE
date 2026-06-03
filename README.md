@@ -1,10 +1,10 @@
-# SHOE — Semantic HOI Open-vocabulary Evaluation
+# SHOE - Semantic HOI Open-vocabulary Evaluation
 
 [![CVPR 2026 Workshop](https://img.shields.io/badge/CVPR%202026%20Workshop-GRAIL--V-blue)](https://openaccess.thecvf.com/content/CVPR2026W/GRAIL-V/papers/Noack_SHOE_-_Semantic_HOI_Open-vocabulary_Evaluation_metric_CVPRW_2026_paper.pdf)
 
 This repository contains the official evaluation code for **SHOE** (Semantic HOI Open-vocabulary Evaluation), a metric for Human-Object Interaction (HOI) detection presented at the CVPR 2026 GRAIL-V Workshop.
 
-> **SHOE — Semantic HOI Open-vocabulary Evaluation metric**
+> **SHOE - Semantic HOI Open-vocabulary Evaluation metric**
 > *CVPR 2026 Workshop on Grounding and Reasoning with Vision-Language Models (GRAIL-V)*
 > [[Paper]](https://openaccess.thecvf.com/content/CVPR2026W/GRAIL-V/papers/Noack_SHOE_-_Semantic_HOI_Open-vocabulary_Evaluation_metric_CVPRW_2026_paper.pdf)
 
@@ -63,8 +63,8 @@ pip install pandas numpy scikit-learn matplotlib tqdm scipy
 ├── log/                              # Output logs (created automatically)
 ├── f1_soft.py                        # SHOE mF1 evaluator
 ├── map_soft.py                       # SHOE mAP evaluator
-├── shoef1.sh                         # Quick-run script for SHOE mF1
-└── shoemap.sh                        # Quick-run script for SHOE mAP
+├── shoef1.sh                         # Quick-run example script for SHOE mF1
+└── shoemap.sh                        # Quick-run example script for SHOE mAP
 ```
 
 ---
